@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_smart_farm_gps,smart.farm.gps,model_smart_farm_gps,,1,1,1,1
+access_smart_farm_weather,smart.farm.weather,model_smart_farm_weather,,1,1,1,1
+access_smart_farm_alert,smart.farm.alert,model_smart_farm_alert,,1,1,1,1
