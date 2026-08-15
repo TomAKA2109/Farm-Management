@@ -1,12 +1,13 @@
 services:
   web:
-    image: odoo:17
+    image: odoo:18
     depends_on:
       - db
     ports:
-      - "8069:8069"
+      - "8060:8069"
     volumes:
       - odoo-web-data:/var/lib/odoo
+      - .:/mnt/extra-addons/smart_farm
     environment:
       - HOST=db
       - USER=odoo
